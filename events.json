@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:50:53.261065+00:00",
+  "updated": "2026-12-18T21:46:17.437400+00:00",
   "source_policy": "NPU + RSS + TG",
   "events": [
     {
@@ -29634,16 +29634,16 @@
       "lon": 36.23,
       "types": [
         "injured",
-        "dead",
         "damage",
-        "hit"
+        "hit",
+        "dead"
       ],
       "weapons": [],
       "status": "Зафиксировано",
       "confidence": "medium",
       "text": "❗️ Один чоловік загинув, двоє поранені через російські обстріли на Харківщині, – ОВА. У Харкові поранено чоловіка, пошкоджено два приватні будинки й автівку. У селі Плоске Великобурлуцької громади один чоловік загинув, ще один дістав поранення. У Гни...",
       "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-12-18T17:50:50.127296+00:00",
+      "published": "2026-12-18T21:46:16.284157+00:00",
       "source": "Труха⚡️Харків",
       "url": "https://t.me/truexakharkiv/109503"
     },
@@ -29910,7 +29910,7 @@
       "confidence": "medium",
       "text": "⚡️ Більше доступних ліків і повернення грошей за препарати при стаціонарному лікуванні, – законопроєкт Терехова-Голубовської. Документ напрацювали лікар-інфекціоніст Ольга Голубовська разом із головою АПМГ Ігорем Тереховим. Про це вона заявила під ча...",
       "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-12-18T17:50:47.921979+00:00",
+      "published": "2026-12-18T21:46:14.121907+00:00",
       "source": "Труха⚡️Україна",
       "url": "https://t.me/truexanewsua/150753"
     },
@@ -29946,7 +29946,7 @@
       "confidence": "medium",
       "text": "⚡️ Терехов закликав не запроваджувати додаткові податки для малого бізнесу під час війни «Ці підприємці могли б працювати в іншому місті чи за кордоном, але обрали Харків. Я дуже ціную цей вибір і хочу, щоб його так само цінували на державному рівні»...",
       "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-12-18T17:50:50.127818+00:00",
+      "published": "2026-12-18T21:46:16.284862+00:00",
       "source": "Труха⚡️Харків",
       "url": "https://t.me/truexakharkiv/109518"
     },
@@ -30083,6 +30083,402 @@
       "published": "2026-12-18T17:50:53.261059+00:00",
       "source": "UKR 2025",
       "url": "https://t.me/ukr_2025_ru/354623"
+    },
+    {
+      "id": "osint-1a9bcc6bb8d7a9e1",
+      "region": "Житомир",
+      "lat": 50.25,
+      "lon": 28.66,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "bomb"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Россия атаковала жилые дома в Житомире: пострадали четыре человека...",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/5/980387/65fab0b11abd6035664605f90098cf7a.jpeg",
+      "published": "2026-12-18T21:46:12.534886+00:00",
+      "source": "Украинская Правда",
+      "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068449/"
+    },
+    {
+      "id": "osint-261d80414c6dfef9",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "damage",
+        "hit"
+      ],
+      "weapons": [
+        "bomb"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Россияне атаковали Днепр: пострадали два человека, поврежден корпус колледжа культуры...",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/7/980376/c725d43204f9d8af30825f166da08955.jpeg",
+      "published": "2026-12-18T21:46:12.534969+00:00",
+      "source": "Украинская Правда",
+      "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068447/"
+    },
+    {
+      "id": "osint-bdb769afd7521cf3",
+      "region": "Краматорск",
+      "lat": 48.73,
+      "lon": 37.58,
+      "types": [
+        "injured",
+        "hit",
+        "dead"
+      ],
+      "weapons": [
+        "bomb"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "В результате бомбардировок РФ по Краматорскому району погибла женщина, ещё 4 человека ранены...",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/6/980295/f667be9d04cb4c4bd072086eb93dbc12.jpeg",
+      "published": "2026-12-18T21:46:12.535240+00:00",
+      "source": "Украинская Правда",
+      "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068431/"
+    },
+    {
+      "id": "osint-5884fac0132857e2",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Украинцев предупредили о возможной атаке РФ на мосты: где есть угроза...",
+      "image": "https://img.tsn.ua/cached/704/tsn-dcf0ded845fb4249b37e656be0b1987a/thumbs/608xX/35/c7/3398f75625a113530fe1d7f7dbc7c735.jpeg",
+      "published": "2026-12-18T21:46:13.030319+00:00",
+      "source": "ТСН",
+      "url": "https://tsn.ua/ru/ukrayina/ukraintsev-predupredili-o-vozmozhnoy-atake-rf-na-mosty-gde-est-ugroza-3247811.html"
+    },
+    {
+      "id": "osint-61d011ba93a4da03",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "injured"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "В Киеве увеличат доплаты медикам: сколько будут получать врачи и медсестры 2027 года...",
+      "image": "https://img.tsn.ua/cached/141/tsn-0b4bc102/thumbs/608xX/0c/66/00b1cacdf39dea01a821133b199c660c.jpg",
+      "published": "2026-12-18T21:46:13.030591+00:00",
+      "source": "ТСН",
+      "url": "https://kyiv.tsn.ua/ru/kyiv/v-kieve-uvelichat-doplaty-medikam-skolko-budut-poluchat-vrachi-i-medsestry-2027-goda-3247803.html"
+    },
+    {
+      "id": "osint-de00171d27167922",
+      "region": "Луцк",
+      "lat": 50.75,
+      "lon": 25.34,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Часть города на западе Украины осталась без света после атаки РФ: что известно...",
+      "image": "https://img.tsn.ua/cached/046/tsn-ed71814124f95cefb3093cdb7dd2dd14/thumbs/608xX/18/7b/f1c707a29af1ab813d7bae4b32e27b18.jpeg",
+      "published": "2026-12-18T21:46:13.031133+00:00",
+      "source": "ТСН",
+      "url": "https://tsn.ua/ru/ukrayina/chast-goroda-na-zapade-ukrainy-ostalas-bez-sveta-posle-ataki-rf-chto-izvestno-3247755.html"
+    },
+    {
+      "id": "osint-fa313fa39b94f04d",
+      "region": "Полтава",
+      "lat": 49.59,
+      "lon": 34.55,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Балістика на Полтавщину . UPD: Канів - вибухи. Захисти себе та близьких. Всі сповіщення про небезпеку тут: https://t.me/monitor_ua...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-18T21:46:14.122419+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/150764"
+    },
+    {
+      "id": "osint-a11432ba34f075a0",
+      "region": "Сумы",
+      "lat": 50.91,
+      "lon": 34.8,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile",
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "‼️ Існує всього декілька способів вижити під час атаки. 1. Сумнівний спосіб: забити і сподіватися що вас не зачепить. 2. Розумний: підключити систему раннього сповіщення «Тризуб», щоб знати коли і скільки ракет буде. 🚀 Це єдина система в Україні, яка...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-18T21:46:15.119527+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102137"
+    },
+    {
+      "id": "osint-07794fcf12929d8f",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Вибух у передмісті. Труха ⚡️ Харків | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-18T21:46:16.285341+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109531"
+    },
+    {
+      "id": "osint-0efc1ad2bba967be",
+      "region": "Сумы",
+      "lat": 50.91,
+      "lon": 34.8,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile",
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "‼️ Існує всього декілька способів вижити під час атаки. 1. Сумнівний спосіб: забити і сподіватися що вас не зачепить. 2. Розумний: підключити систему раннього сповіщення «Тризуб», щоб знати коли і скільки ракет буде. 🚀 Це єдина система в Україні, яка...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-18T21:46:16.285444+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109533"
+    },
+    {
+      "id": "osint-bd002a8b37154b0e",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Взрывы гремят в Днепропетровске и Тульчине Винницкой области...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.436245+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354657"
+    },
+    {
+      "id": "osint-6f56abd2d1908bb6",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Продолжается налёт БПЛА по целям в Запорожье...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.436353+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354659"
+    },
+    {
+      "id": "osint-8d11f1e197af5f54",
+      "region": "Краматорск",
+      "lat": 48.73,
+      "lon": 37.58,
+      "types": [
+        "damage",
+        "hit"
+      ],
+      "weapons": [
+        "artillery",
+        "bomb",
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "‼️ Фронтовая сводка за 18 декабря от канала «Украина.ру» 🟥 География атак противника: ВСУ атаковали Ростовскую и Белгородскую области, Кубань, Крым, Донбасс и Новороссию. После атаки на Крымский мост временно приостанавливалось движение поездов. Крит...",
+      "image": "https://cdn4.telesco.pe/file/YTzc2dbHj-7m-K0LZI9tesVTYDrZlzSN68ZMw70wgKH3QoHXA4KUlWFZGMBKmCHAHEytlqhWbKxj7_CtfyIqcFZZ2Mik8Fm7tGWl7wLunfCQDUd-cxXZ3Ip8JucRJLcT6lQDqt8vg123qnkOiAFjnHRrYFcRFR0LXbxKzvMUNsebLDxmpi4xvF2gJvODzO7usjvyvOjoOugBcXHHIbjkJLvGvjgkphXvpiHkEtwonY9rTLQdXg8iifhrYxLJ5Cv98-Z5okicotOGJYsLjRxPuJYmwa0Hidwww9kYNKANmLri0nRhqb9lKtpU1332PNsIi5jRhswIaLrDazvHk0eTuQ",
+      "published": "2026-12-18T21:46:17.436629+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354662"
+    },
+    {
+      "id": "osint-98dfc2da31b07467",
+      "region": "Черкассы",
+      "lat": 49.44,
+      "lon": 32.06,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Ракетный удар нанесён по цели в Каневе Черкасской области...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.436688+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354663"
+    },
+    {
+      "id": "osint-5e47979c10822332",
+      "region": "Черкассы",
+      "lat": 49.44,
+      "lon": 32.06,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Ракетный удар нанесён по цели в Каневе Черкасской области...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.436759+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354664"
+    },
+    {
+      "id": "osint-0e7b5c2abf9449bd",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🚀 Ещё две ракеты летят к Каневу Кроме того, взрывы вновь гремят в Запорожье....",
+      "image": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "published": "2026-12-18T21:46:17.436848+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354666"
+    },
+    {
+      "id": "osint-9e906cd845f35fdd",
+      "region": "Одесса",
+      "lat": 46.48,
+      "lon": 30.72,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Взрыв прогремел в Одессе, передают местные жители...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.436932+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354668"
+    },
+    {
+      "id": "osint-d099f141f69f461a",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile",
+        "bomb"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "‼️ Друзья, вот и подошла к концу пятница. Мы целый день работали для вас и собрали самые важные новости об Украине и мире в одну большую вечернюю сводку Главное за 18 декабря — в нашей хронике: 🟥 Зеленский предложил США провести новый раунд переговор...",
+      "image": "https://cdn4.telesco.pe/file/QxVsebQycbI9TfW_E_CmloJ7FpULgwOnifJk4xXl-UXHLM2MoQ3FtTGaTnMrdzMOmDQg-nQufC-Qp4Gw_5MUSYH0oHRDq91X4dknFvFCB3EeEnOxAh-rSxbbQFCIVQPlBK96QdtpEmqBZQWan08nKoEcAgbpzP_OTl6bcrTrwNMaCISr--e4kEWX3P9PFxARybatnsK0P5DIUx9aRLXACk4-bxm46CvLtE0ULBqsZFRIH-zJ9k2BBC2b4RGqVc0Z-TDKxu68yzFrqB9_SFwN6RQc27U4dqYekLSdSonwvPLEuEux7DXiTT24T1vOS4gpqUYgPECV2hJRQmHJ3ndp1g.jpg",
+      "published": "2026-12-18T21:46:17.437193+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354670"
+    },
+    {
+      "id": "osint-7edf5f3cdb69eccf",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Идёт налёт БПЛА по целям в Днепропетровске...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.437303+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354672"
+    },
+    {
+      "id": "osint-b212b9440fd04b48",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🚀 Ещё две ракеты летят к Каневу Кроме того, взрывы вновь гремят в Запорожье....",
+      "image": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "published": "2026-12-18T21:46:17.437351+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354673"
+    },
+    {
+      "id": "osint-59fd0a61a762be5c",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Идёт налёт БПЛА по целям в Днепропетровске...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-18T21:46:17.437394+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/354674"
     }
   ]
 }
