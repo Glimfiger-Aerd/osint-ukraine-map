@@ -1,476 +1,7 @@
 {
-  "updated": "2026-12-23T06:36:46.422468+00:00",
+  "updated": "2026-12-23T14:24:23.004940+00:00",
   "source_policy": "NPU + RSS + TG",
   "events": [
-    {
-      "id": "osint-e5f2931ee1089c41",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit",
-        "damage"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "ЕС вызвал дипломата РФ после того, как российские удары повредили посольства в Киеве...",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/4/962625/5445deb44cd2aa7fca9c6fc3bdc1288a.jpeg",
-      "published": "2026-11-23T13:10:25.760665+00:00",
-      "source": "Украинская Правда",
-      "url": "https://www.pravda.com.ua/rus/news/2026/11/23/8064211/"
-    },
-    {
-      "id": "osint-76006911d704008c",
-      "region": "Краматорск",
-      "lat": 48.73,
-      "lon": 37.58,
-      "types": [
-        "dead",
-        "hit",
-        "injured"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "РФ в Краматорске ударила по эвакуационному авто, в котором находились люди: двое погибших...",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/a/962519/1a623e88959de9924773d1565c7b515c.jpeg",
-      "published": "2026-11-23T13:10:25.761782+00:00",
-      "source": "Украинская Правда",
-      "url": "https://www.pravda.com.ua/rus/news/2026/11/23/8064183/"
-    },
-    {
-      "id": "osint-9cea5969509dee59",
-      "region": "Запорожье",
-      "lat": 47.84,
-      "lon": 35.14,
-      "types": [
-        "dead",
-        "hit",
-        "injured"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Трое человек погибли в результате попадания в здание частной клиники в Запорожье...",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/1/962498/615b848369ab0e3634fcd10fab9130b2.jpeg",
-      "published": "2026-11-23T13:10:25.762032+00:00",
-      "source": "Украинская Правда",
-      "url": "https://www.pravda.com.ua/rus/news/2026/11/23/8064178/"
-    },
-    {
-      "id": "osint-a49f256c92c35c6a",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "ДТЭК установил рекорд по восстановлению света за неделю в 2026 году: более 3,5 млн семей...",
-      "image": "",
-      "published": "2026-11-23T13:10:26.357451+00:00",
-      "source": "ТСН",
-      "url": "https://tsn.ua/ru/groshi/dtek-ustanovil-rekord-po-vosstanovleniyu-sveta-za-nedelyu-v-2026-godu-bolee-35-mln-semey-3224379.html"
-    },
-    {
-      "id": "osint-1155abdef68f2be0",
-      "region": "Сумы",
-      "lat": 50.91,
-      "lon": 34.8,
-      "types": [
-        "hit",
-        "injured"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "РФ атаковала аптеку в одном из городов Украины: мужчина получил тяжелые ранения (фото)...",
-      "image": "https://img.tsn.ua/cached/921/tsn-51cb131e/thumbs/608xX/8e/22/6528ccfde46ea0a9602b43e3e9e1228e.jpg",
-      "published": "2026-11-23T13:10:26.357736+00:00",
-      "source": "ТСН",
-      "url": "https://tsn.ua/ru/ukrayina/rf-atakovala-apteku-v-odnom-iz-gorodov-ukrainy-muzhchina-poluchil-tyazhelye-raneniya-foto-3224343.html"
-    },
-    {
-      "id": "osint-c37e5c8d35ef6e92",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "dead",
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Без мамы остались двое детей: во время удара РФ в супермаркет на Киевщине трагически погибла учительница (обновлено)...",
-      "image": "https://img.tsn.ua/cached/426/tsn-51cb131e/thumbs/608xX/01/8b/9fb10d9d18c9164c72f79caf34ae8b01.jpg",
-      "published": "2026-11-23T13:10:26.358822+00:00",
-      "source": "ТСН",
-      "url": "https://tsn.ua/ru/ukrayina/bez-mamy-ostalis-dvoe-detey-vo-vremya-udara-rf-v-supermarket-na-kievschine-tragicheski-pogibla-uchitelnitsa-3224047.html"
-    },
-    {
-      "id": "osint-e64cbcbd3836cf70",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "В Киеве мужчина ранил ножом собаку из-за выгула вблизи его дома: что было дальше...",
-      "image": "https://img.tsn.ua/cached/980/tsn-51cb131e/thumbs/608xX/71/88/07504ead6e8a0eeb0e88476330a58871.jpg",
-      "published": "2026-11-23T13:10:26.358912+00:00",
-      "source": "ТСН",
-      "url": "https://kyiv.tsn.ua/ru/kyiv/v-kieve-50-letniy-muzhchina-ranil-nozhom-sobaku-iz-za-vygula-vblizi-ego-doma-chto-bylo-dalshe-3224275.html"
-    },
-    {
-      "id": "osint-65c5699730c26aa2",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "россия нанесёт ядерный удар в случае тайных поставок ядерного оружия Украине, заявив мєдвєдєв. За його словами, «Київ та НАТО вже створювали ситуації, за яких москва могла застосувати ядерну зброю». Однак досі потреби в цьому не виникало. Ні дня без ...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:27.358474+00:00",
-      "source": "Труха⚡️Україна",
-      "url": "https://t.me/truexanewsua/149349"
-    },
-    {
-      "id": "osint-33a97bd14bce1923",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Вибух 💥 Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.236034+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107195"
-    },
-    {
-      "id": "osint-ad4c0e36e4e4783c",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Вибух 💥 Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.236135+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107196"
-    },
-    {
-      "id": "osint-3c46262ffa9533e4",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Вибух 💥 Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.236369+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107199"
-    },
-    {
-      "id": "osint-dbf851082f78a7b7",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Вибух 💥 Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.236592+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107202"
-    },
-    {
-      "id": "osint-094cd5372d4aa121",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "Вибух 💥 Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.236811+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107207"
-    },
-    {
-      "id": "osint-916faf84e97b54e6",
-      "region": "Харьков",
-      "lat": 49.99,
-      "lon": 36.23,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "❗️ Влучання по багатоповерхівці у Шевченківському районі, – Терехов. Труха ⚡️ Харків | Надіслати новину...",
-      "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-11-23T13:10:29.237065+00:00",
-      "source": "Труха⚡️Харків",
-      "url": "https://t.me/truexakharkiv/107209"
-    },
-    {
-      "id": "osint-3a42a1852727018a",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Взрывы в Днепропетровске продолжаются...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.230702+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349961"
-    },
-    {
-      "id": "osint-8de99383b5a5d408",
-      "region": "Чернигов",
-      "lat": 51.25,
-      "lon": 32.0,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 В Черниговской области гремят взрывы...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.231045+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349963"
-    },
-    {
-      "id": "osint-f8db5e92228b10fb",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "‼️ Сотрудница ТЦК скопила солидную сумму наличными, две квартиры и новый джип: мобилизация денег идёт успешнее людской Член военно-врачебной комиссии Черкасского ТЦК Оксана Глущенко задекларировала 325 тысяч доларов и 33 тысячи евро наличными (почти ...",
-      "image": "//telegram.org/img/emoji/40/E280BC.png",
-      "published": "2026-11-23T13:10:30.231275+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349964"
-    },
-    {
-      "id": "osint-279d419fb5fcf18b",
-      "region": "Черкассы",
-      "lat": 49.44,
-      "lon": 32.06,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 В Умани Черкасской области раздаются взрывы...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.231376+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349965"
-    },
-    {
-      "id": "osint-401efdf5778f4693",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Взрывы в Новомосковске Днепропетровской области и в Сумах...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.231460+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349966"
-    },
-    {
-      "id": "osint-ba2512201781d343",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit"
-      ],
-      "weapons": [
-        "artillery"
-      ],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "❗️ Жители Эстонии выступили против полного закрытия границы с Россией и начали сбор подписей в поддержку соответствующей петиции, сообщает портал Delfi Авторы петиции требуют предусмотреть исключения для граждан, которым необходимо навещать пожилых и...",
-      "image": "https://cdn4.telesco.pe/file/p0bgCPisQQWW7O37ub6igqWRiWfNfLRVPBxhVC3n2Ut_NujxowGAFpb2wt-mQJYsJTRYoUuDJwirHms6JuXA3oHZAvXodR_vJ4gBByfveuE8e7Z92V1QghtI_5tq6YrHEDWZoTSgnAMU_gIpS5CP-GShD-PgzdW1NHDHMAjkIzZ1EEwVsY_jwXe3AapEgsBqcjWrGdhKxRPwB5CakLKLKm5vy8XqjMvKTbxwuXfhBrKSk5rOTuOQL4lQtkpJZvZmlcfXwTup2yIUP7MBxJHQYmZP5grHYHjFn453KWKFQLrhxabhx7_tuU-9NGTmfvQmybyrYiEPsGmH67Mzi-t-Gw",
-      "published": "2026-11-23T13:10:30.232016+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349969"
-    },
-    {
-      "id": "osint-dff99fc47e6dd147",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Взрывы в Новомосковске Днепропетровской области и в Сумах...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232247+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349971"
-    },
-    {
-      "id": "osint-6d2f18fdf5585eba",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Продолжают наноситься удары в Днепропетровске...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232340+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349972"
-    },
-    {
-      "id": "osint-af3e0be58a17e710",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Удар нанесён по Василькову в Киевской области...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232415+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349973"
-    },
-    {
-      "id": "osint-dbcef32106398757",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Новые удары в Киевской области, взрывы гремят в Борисполе...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232491+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349974"
-    },
-    {
-      "id": "osint-9b48f1b0c778a624",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Взрывы в Киеве и в Кременчуге Полтавской области...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232695+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349976"
-    },
-    {
-      "id": "osint-e6699498b5966cf9",
-      "region": "Киев",
-      "lat": 50.45,
-      "lon": 30.52,
-      "types": [
-        "hit"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💥 Киев — взрывы...",
-      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
-      "published": "2026-11-23T13:10:30.232990+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349979"
-    },
-    {
-      "id": "osint-974bdb219f2770ab",
-      "region": "Днепр",
-      "lat": 48.46,
-      "lon": 35.05,
-      "types": [
-        "hit",
-        "damage"
-      ],
-      "weapons": [],
-      "status": "Зафиксировано",
-      "confidence": "medium",
-      "text": "💡 В Днепропетровской области за два дня повреждены четыре энергообъекта ДТЭК По сообщениям украинских СМИ, в результате повторных ударов повреждено оборудование, на нескольких объектах вспыхнули пожары. Без электроснабжения остались около 353 тысяч д...",
-      "image": "//telegram.org/img/emoji/40/F09F92A1.png",
-      "published": "2026-11-23T13:10:30.233140+00:00",
-      "source": "UKR 2025",
-      "url": "https://t.me/ukr_2025_ru/349980"
-    },
     {
       "id": "osint-e7f6fef85cca7948",
       "region": "Киев",
@@ -31091,7 +30622,7 @@
       "confidence": "medium",
       "text": "❗️ Буде друга хвиля ракет: до 12 літаків стратегічної авіації рф у повітрі, – монітори. На пускових в районі 08:30. Труха ⚡️ Харків | Надіслати новину...",
       "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-12-23T06:36:45.365666+00:00",
+      "published": "2026-12-23T14:24:22.245090+00:00",
       "source": "Труха⚡️Харків",
       "url": "https://t.me/truexakharkiv/109851"
     },
@@ -31110,7 +30641,7 @@
       "confidence": "medium",
       "text": "❗️ Зафіксовано пуски крилатих ракет Х-101 із бортів Ту-160 . Труха ⚡️ Харків | Надіслати новину...",
       "image": "//telegram.org/img/emoji/40/E29AA1.png",
-      "published": "2026-12-23T06:36:45.365752+00:00",
+      "published": "2026-12-23T14:24:22.245192+00:00",
       "source": "Труха⚡️Харків",
       "url": "https://t.me/truexakharkiv/109852"
     },
@@ -31262,6 +30793,635 @@
       "published": "2026-12-23T06:36:46.422460+00:00",
       "source": "UKR 2025",
       "url": "https://t.me/ukr_2025_ru/355437"
+    },
+    {
+      "id": "osint-18ece34ced685195",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "dead",
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Российская ракета попала в дорогу на столичном Подоле: горели 14 авто, есть погибшие...",
+      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/1/983151/e124563b26567f5138840c147a865703.jpeg",
+      "published": "2026-12-23T14:24:19.653505+00:00",
+      "source": "Украинская Правда",
+      "url": "https://www.pravda.com.ua/rus/news/2026/12/23/8069116/"
+    },
+    {
+      "id": "osint-fa76b8a1a12225d2",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "НАБУ провело обыски в Киевской ОВА: что известно о вероятной коррупции в защите энергетики...",
+      "image": "https://img.tsn.ua/cached/129/tsn-51cb131e/thumbs/608xX/28/8c/71e7eb9170e956c5927bd31cdb558c28.jpg",
+      "published": "2026-12-23T14:24:19.936207+00:00",
+      "source": "ТСН",
+      "url": "https://tsn.ua/ru/ukrayina/kyiv/nabu-provelo-obyski-v-kievskoy-ova-chto-izvestno-o-veroyatnoy-korruptsii-v-zaschite-energetiki-3251171.html"
+    },
+    {
+      "id": "osint-9dad89b83591dffa",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Удар по Киевской ГЭС: грозит ли столице сценарий Каховской катастрофы...",
+      "image": "https://img.tsn.ua/cached/534/tsn-0b4bc102/thumbs/608xX/19/3c/961104c3f886ba94ce1cf5fd37a33c19.jpg",
+      "published": "2026-12-23T14:24:19.936321+00:00",
+      "source": "ТСН",
+      "url": "https://kyiv.tsn.ua/ru/kyiv/udar-po-kievskoy-ges-grozit-li-stolitse-stsenariy-kahovskoy-katastrofy-3251167.html"
+    },
+    {
+      "id": "osint-edbbc2cc4de10f55",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "dead",
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "РФ ударила в дорогу в Киеве: вспыхнуло много автомобилей, погибли люди — шокирующие детали (обновлено)...",
+      "image": "https://img.tsn.ua/cached/321/tsn-51cb131e/thumbs/608xX/25/8e/30a86ee6e227ab510741de4e3ae68e25.jpg",
+      "published": "2026-12-23T14:24:19.936805+00:00",
+      "source": "ТСН",
+      "url": "https://kyiv.tsn.ua/ru/kyiv/kiev-snova-pod-raketnym-udarom-priletelo-pryamo-v-dorogu-vspyhnuli-avtomobili-pervye-detali-obnovleno-3251067.html"
+    },
+    {
+      "id": "osint-b7fa69d858f28f3d",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "У Путина сделали новое заявление о рождественском перемирии на фоне массированных ударов по Киеву и Запорожью...",
+      "image": "https://img.tsn.ua/cached/060/tsn-51cb131e/thumbs/608xX/a2/1c/59808a2b69bc43561159187ba3c11ca2.jpg",
+      "published": "2026-12-23T14:24:19.936887+00:00",
+      "source": "ТСН",
+      "url": "https://tsn.ua/ru/svit/u-putina-sdelali-novoe-zayavlenie-o-rozhdestvenskom-peremirii-na-fone-massirovannyh-udarov-po-kievu-i-zaporozhyu-3251127.html"
+    },
+    {
+      "id": "osint-e58284618008e271",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Крилаті ракети на Київ! Слідкувати за цілями: https://t.me/truexakyiv...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.713940+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/150996"
+    },
+    {
+      "id": "osint-4619cb9323c84670",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Балістика на Київ, декілька ракет!...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.714014+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/150997"
+    },
+    {
+      "id": "osint-589499c6d5f37eac",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit",
+        "damage"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🤬 русня намагалася пошкодити греблю Київської ГЕС під час нічної атаки, – МЗС. ТРУХА ⚡️ Україна | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.714092+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/150998"
+    },
+    {
+      "id": "osint-474c15f2c652bafc",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🤬 Терор Запоріжжя триває майже цілодобово: реактивний БпЛА вдарив по будинку, – місцеві канали. Усі деталі: https://t.me/+kmm1BQu_MghjOTMy...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.714298+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/151001"
+    },
+    {
+      "id": "osint-37b85de6ca0a558e",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone",
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ 6 хвиль російських атак було сьогодні: 36 балістичних, 40 крилатих та авіаційних ракет, 240 ударних дронів , – Зеленський. Однією з мішеней була дамба Київської ГЕС. Від цілісності цього обʼєкта залежить життя сотень тисяч людей. ТРУХА ⚡️ Україна ...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.714506+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/151005"
+    },
+    {
+      "id": "osint-82458c7db6350d98",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit",
+        "injured"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🤯 Треш. Через 15 хв. після атаки на Київ дорогою йшла дівчина, яка голосно кричала, ймовірно потребувала допомоги. Реакція ювенальної поліції – на відео, – місцеві канали. В поліції Києва пізніше повідомили , що розпочали службове розслідування і від...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:20.714637+00:00",
+      "source": "Труха⚡️Україна",
+      "url": "https://t.me/truexanewsua/151007"
+    },
+    {
+      "id": "osint-71ea25b7c759e6c2",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Влучання в Подільському районі в проїжджу частину. Горять автівки, – Кличко. Екстрені служби прямують на місце. Труха ⚡️ Київ | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422272+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102630"
+    },
+    {
+      "id": "osint-874eaffd1a0c24d9",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "dead",
+        "hit",
+        "damage"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Четверо людей загинуло через влучання по дорожньому полотну у Подільському районі, – Кличко. Там горіло 14 автомобілів, пожежу вже ліквідували. Труха ⚡️ Київ | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422486+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102634"
+    },
+    {
+      "id": "osint-cd3b4a6fb72fb179",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "drone",
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ 6 хвиль російських атак було сьогодні: 36 балістичних, 40 крилатих та авіаційних ракет, 240 ударних дронів, – Зеленський. Однією з мішеней була дамба Київської ГЕС. Від цілісності цього обʼєкта залежить життя сотень тисяч людей. Труха ⚡️ Київ | На...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422573+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102635"
+    },
+    {
+      "id": "osint-5a3fd347394e3284",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "dead",
+        "hit",
+        "damage"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "Четверо людей загинуло через влучання по дорожньому полотну у Подільському районі, – Кличко. Там горіло 14 автомобілів, пожежу вже ліквідували. Труха ⚡️ Київ | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422640+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102636"
+    },
+    {
+      "id": "osint-2936438dbaff5f19",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Пусковий маневр бортом Ту-160 з району аеродрому «Енгельс», – монітори. Очікуємо підліт крилатих ракет близько 15:30, якщо пуски реальні. Труха ⚡️ Київ | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422716+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102637"
+    },
+    {
+      "id": "osint-18b7d7f58d5490cb",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🤯 Дівчина голосно кричала посеред вулиці після атаки на Київ: очевидці звернули увагу на реакцію ювенальної поліції. Інцидент стався приблизно через 15 хвилин після обстрілу. Дівчина, ймовірно, потребувала допомоги. Як оцінюєте дії правоохоронців? 👇 ...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422821+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102638"
+    },
+    {
+      "id": "osint-ec5f730eae8afee9",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Пусковий маневр бортом Ту-160 з району аеродрому «Енгельс», – монітори. Очікуємо підліт крилатих ракет близько 15:30, якщо пуски реальні. Труха ⚡️ Київ | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:21.422951+00:00",
+      "source": "Труха⚡️Київ",
+      "url": "https://t.me/truexakyiv/102640"
+    },
+    {
+      "id": "osint-67e7d5ab79193b6d",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Зафіксовано пуски крилатих ракет Х-101 із бортів Ту-160. Труха ⚡️ Харків | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:22.245276+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109853"
+    },
+    {
+      "id": "osint-a2186f8f93f9242c",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "hit"
+      ],
+      "weapons": [
+        "missile"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "⚠️ Загроза пусків ракет Х-59/Х-69, – монітори. Труха ⚡️ Харків | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:22.245581+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109856"
+    },
+    {
+      "id": "osint-c98a7d84fe5b27d1",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "dead",
+        "injured"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Вагітна жінка та чоловік загинули у ДТП на Героїв Харкова. Сьогодні там зіткнулися три автівки. На жаль, ненароджена дитина загиблої жінки також не вижила. Ще троє людей отримали травми. Труха ⚡️ Харків | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:22.245680+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109858"
+    },
+    {
+      "id": "osint-0827db3223084439",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "dead",
+        "injured"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Вагітна жінка та чоловік загинули у ДТП на Героїв Харкова. Сьогодні там зіткнулися три автівки. На жаль, ненароджена дитина загиблої жінки також не вижила. Ще троє людей отримали травми. Труха ⚡️ Харків | Надіслати новину...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:22.245755+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109859"
+    },
+    {
+      "id": "osint-d6733116147cee0c",
+      "region": "Харьков",
+      "lat": 49.99,
+      "lon": 36.23,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🤯 Вибух протипіхотної міни «Пелюстка» стався в Новобаварському районі. Попередньо, чоловік знайшов предмет на вулиці та приніс його у дім знайомого. Там міна здетонувала, чоловік втратив два пальці руки. Нагадуємо: не торкайтеся невідомих і підозріли...",
+      "image": "//telegram.org/img/emoji/40/E29AA1.png",
+      "published": "2026-12-23T14:24:22.245945+00:00",
+      "source": "Труха⚡️Харків",
+      "url": "https://t.me/truexakharkiv/109862"
+    },
+    {
+      "id": "osint-3c7a8b495e7cff0d",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Киев — взрывы...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.003271+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355498"
+    },
+    {
+      "id": "osint-c20aa9293c5d28bd",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Киев — взрывы...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.003350+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355499"
+    },
+    {
+      "id": "osint-dfdfa6e05a65052a",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "injured"
+      ],
+      "weapons": [
+        "drone"
+      ],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "❗️ Европа вряд ли может быть посредником по Украине, так как активно вовлечена в войну на стороне Киева, заявил Дмитрий Песков Пресс-секретарь президента также отметил, что договоренности России и Европы по безопасности в любом случае станут составно...",
+      "image": "https://cdn4.telesco.pe/file/Nl9iwECU2bXjvZMjIJq2FboTo34dMf-6rUV3WV99HaZHbjfX5MG5AzFO85s_TAkV-TyEGrYeIZNRSEbPikwYmh_EFDijnMCCO_fDxtk7h9plveRquG5n_yTosSIh7kU-5dqA5xE8emGfEHacIFBYbcXnhw9PlxNSCJWJGAbHdQQ37ze7Z2c56-rq0SXLmsnGilDe4tVhc_z3HZjoamdCq2-Yy8802TWixhkUeir4HOfgUNEHOQCoXb1UOQuUvLQDdgHWRR3T8TwDslew7-j-LbV4vC6yT4ib2dGz4SrPgz32oAB1J42t1o9ggcuccZaGYwMxTU0NBbRSloAOu--H1g.jpg",
+      "published": "2026-12-23T14:24:23.003717+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355502"
+    },
+    {
+      "id": "osint-8ae40fc5d4387b6e",
+      "region": "Одесса",
+      "lat": 46.48,
+      "lon": 30.72,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 В Измаиле Одесской области раздаются взрывы...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.003823+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355504"
+    },
+    {
+      "id": "osint-29c2a68905cba8e9",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 В Запорожье гремят новые взрывы...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.003941+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355506"
+    },
+    {
+      "id": "osint-c23f5d73bf0bdc2d",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 В Запорожье продолжаются взрывы, также удары были нанесены в Днепропетровске...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.004105+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355508"
+    },
+    {
+      "id": "osint-fd9709708e2ff0c7",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 В Киеве продолжают наноситься удары...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.004158+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355509"
+    },
+    {
+      "id": "osint-f2e1ccdea4f2fa49",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Взрывы гремят в Корсуне Черкасской области и продолжаются в Запорожье...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.004216+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355510"
+    },
+    {
+      "id": "osint-3effbbc5bb8b2d6a",
+      "region": "Киев",
+      "lat": 50.45,
+      "lon": 30.52,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "🇱🇹 Литва пытается склонить россиян и белорусов каяться за Россию Сейм Литвы принял поправки, согласно которым с 1 января 2027 года граждане России и Белоруссии для участия в научных, культурных, образовательных и спортивных мероприятиях в Литве должн...",
+      "image": "https://cdn4.telesco.pe/file/bu5RvHqvvmA2TvXh3O1TDyDTnEkWbPOE3rT5rOhvsePS7JXaMMV3PnH5Qj-J0_okR0y6yRPKT7OLXlbdh5AUm1ZNcSiUSfLEEFFJr2YV7DVtJoWMizrf5F0qIbxdkO-jBLzPGjTdyi6bWixW9YXZwnXEvcw6FQ0OHIahfkMkbeXFnZ6Q6UAh7s0nSU5Gxz0PPt4bFQ7kTtb5zOYbNTl5bGyi7Rdr2VN3rmyGE76tbYLXTg_QyPLplsmbjcuud_iQ-zpvjbvCN7GA_X3jZ77xdGARq8Hpzlnvd0LPLxZExHAubKKGgSIIxn1pInXtsMMeeq75Rt9iSXxuCyeyf5c5AA.jpg",
+      "published": "2026-12-23T14:24:23.004371+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355511"
+    },
+    {
+      "id": "osint-0492f5c3e362b7ba",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Взрывы в Запорожье не прекращаются, удары наносятся один за другим...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.004552+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355513"
+    },
+    {
+      "id": "osint-b8599f0900d6b525",
+      "region": "Днепр",
+      "lat": 48.46,
+      "lon": 35.05,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 В Днепропетровске прогремела серия взрывов О задымлении и пожаре после взрывов сообщают местные каналы. Главный по Украине 🔄 Аналитика 🔄 Видео Мы в MAX 🔄 👍...",
+      "image": "https://cdn4.telesco.pe/file/sGYraRqp9q2fLk-mvXI7KEcXMj60ADLB6FvN98OmHn7mz5Acy2xPcbN4i1uZusN67JHuMTZ7ycHZ3nQr15r0OJk9BBIqHu7AYYeCuXs46L-VdJvqZG3ORo-78AyLZT_4pAoQZVzlVJ7JjndBo6LqdN5BIuBMVQugIxPgfVQgoYk6uOn9p4MAh3Oz4ylI8EpnNiX2SEFCbUWiukzhu_86itQSqFJNE8EpymNT8f5GHCIRz_gnSbXVXSByynzvpk3u0AbIp-aTJ8Elv6DCoq8Jkxj6j7Pjb6oXfd-BDMNZrF6ggUY9PXbJuTuLln4w5WYBugAtoqqDB-vU_HIK2jjqUg.jpg",
+      "published": "2026-12-23T14:24:23.004765+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355516"
+    },
+    {
+      "id": "osint-0d286bb43e67ea5f",
+      "region": "Запорожье",
+      "lat": 47.84,
+      "lon": 35.14,
+      "types": [
+        "hit"
+      ],
+      "weapons": [],
+      "status": "Зафиксировано",
+      "confidence": "medium",
+      "text": "💥 Запорожье — новые взрывы...",
+      "image": "//telegram.org/img/emoji/40/F09F92A5.png",
+      "published": "2026-12-23T14:24:23.004934+00:00",
+      "source": "UKR 2025",
+      "url": "https://t.me/ukr_2025_ru/355518"
     }
   ]
 }
